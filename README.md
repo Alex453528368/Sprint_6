@@ -1,4 +1,4 @@
-# Sprint_5: "Page Object"
+# Sprint_6: "Page Object"
 
 Автотесты для сервиса «Яндекс.Самокат»
 
